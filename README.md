@@ -1,5 +1,1 @@
-# React + Vite
-
-this project about basic react
-
-//to develop website ui
+Create a basic counter app. Understood about component, jsx, react, useState hook
